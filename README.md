@@ -6,9 +6,6 @@
 - **Repository:** https://github.com/Serg0372/Web_Studio
 - **Макет:** [Web-Studio (Version 5.0)](https://www.figma.com/design/MhUBxEzpNPRYnROWCusv4e/Web-Studio--Version-5.0---Copy-?node-id=297046-1554&p=f&t=8bbslfE2BTiE9wRg-0)
 
-
-зроби попередню таблицю, а після пушу я впишу вже цифри точні
-
 ## 📊 Результати аудиту (PageSpeed Insights)
 
 Звіт від **29.12.2026 (22:32:33)** (попередня таблиця — підстав точні фінальні цифри після деплою):
