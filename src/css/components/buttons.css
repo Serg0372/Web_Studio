@@ -90,14 +90,11 @@
 }
 
 .button-scroll-up {
-    right: 20px;
-    bottom: 80px;
-}
-
-.button-scroll-down {
-    right: 20px;
+    right: 10px;
     bottom: 20px;
 }
+
+
 
 
 /* ------------------ button-close ------------------ */
